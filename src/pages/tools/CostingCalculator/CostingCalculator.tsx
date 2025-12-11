@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import { Share2, HelpCircle, Plus, Copy } from 'lucide-react';
 import Button from 'components/Button';
 import Toast from 'components/Toast';
+import { ROUTES } from 'utils/constants';
 import {
   IngredientInput,
   AdditionalCosts,
@@ -626,8 +627,7 @@ const CostingCalculator = () => {
 
     // Use the route constant for consistency
     const baseUrl = window.location.origin;
-    const costingCalculatorRoute = '/tools/costing-calculator';
-    const shareUrl = `${baseUrl}${costingCalculatorRoute}?data=${encoded}`;
+    const shareUrl = `${baseUrl}${ROUTES.TOOLS.COSTING_CALCULATOR}?data=${encoded}`;
 
     // Check URL length (some browsers have limits)
     if (shareUrl.length > 2000) {

@@ -1,7 +1,13 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ROUTES } from 'utils/constants';
-import { ArrowRight, Calculator, Package, DollarSign, Share2 } from 'lucide-react';
+import {
+  ArrowRight,
+  Calculator,
+  Package,
+  DollarSign,
+  Share2,
+} from 'lucide-react';
 import Button from 'components/Button';
 import styles from './index.module.scss';
 
@@ -68,7 +74,9 @@ function Home() {
       </div>
 
       <div className={styles.cta}>
-        <h2 className={styles.ctaTitle}>Ready to calculate your product costs?</h2>
+        <h2 className={styles.ctaTitle}>
+          Ready to calculate your product costs?
+        </h2>
         <p className={styles.ctaDescription}>
           Start using the Costing Calculator today - completely free, no
           registration required. Perfect for food businesses, bakers, and anyone

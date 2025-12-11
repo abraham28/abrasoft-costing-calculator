@@ -6,6 +6,7 @@ const APP_NAME = 'Costing Calculator';
 // Map routes to page titles
 const routeTitles: Record<string, string> = {
   '/': 'Home',
+  '/calculator': 'Calculator',
   '/dashboard': 'Dashboard',
   '/categories': 'Categories',
   '/transactions': 'Transactions',

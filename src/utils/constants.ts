@@ -112,7 +112,7 @@ export const ROUTES = {
     SUCCESS: '/pos/success',
   },
   TOOLS: {
-    COSTING_CALCULATOR: '/tools/costing-calculator',
+    COSTING_CALCULATOR: '/calculator',
   },
 };
 
